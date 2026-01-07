@@ -1,0 +1,88 @@
+20260105-10:25:38.859 : Created session
+20260105-10:25:38.889 : Connecting to 127.0.0.1 on port 11265
+20260105-10:25:38.902 : Connection succeeded
+20260105-10:25:38.918 : Session reset: ResetOnLogon
+20260105-10:25:38.925 : Session reset: ResetSeqNumFlag
+20260105-10:25:38.948 : Initiated logon request
+20260105-10:25:39.751 : Sequence numbers reset due to ResetSeqNumFlag=Y
+20260105-10:25:39.754 : Received logon
+20260107-06:20:02.521 : Session FIX.4.4:Jetfyx_Q->oneZero_UAT_Q already disconnected: Resetting...
+20260107-06:20:02.532 : Session reset: New session
+20260107-06:20:07.793 : Created session
+20260107-06:20:07.801 : Connecting to 127.0.0.1 on port 11265
+20260107-06:20:07.822 : Connection succeeded
+20260107-06:20:07.830 : Session reset: ResetOnLogon
+20260107-06:20:07.834 : Session reset: ResetSeqNumFlag
+20260107-06:20:07.854 : Initiated logon request
+20260107-06:20:08.661 : Sequence numbers reset due to ResetSeqNumFlag=Y
+20260107-06:20:08.663 : Received logon
+20260107-06:20:29.040 : Initiated logout request
+20260107-06:20:34.042 : Session FIX.4.4:Jetfyx_Q->oneZero_UAT_Q disconnecting: Timed out waiting for logout response
+20260107-06:20:34.044 : Session reset: ResetOnDisconnect
+20260107-06:20:34.045 : Session FIX.4.4:Jetfyx_Q->oneZero_UAT_Q already disconnected: Received msg type 'W' when not logged on
+20260107-06:20:34.045 : Session reset: ResetOnDisconnect
+20260107-06:20:34.055 : Session FIX.4.4:Jetfyx_Q->oneZero_UAT_Q already disconnected: System.ObjectDisposedException: The CancellationTokenSource has been disposed.
+   at System.Threading.CancellationTokenSource.get_Token()
+   at QuickFix.SocketInitiatorThread.ReadSome(Byte[] buffer, Int32 timeoutMilliseconds)
+   at QuickFix.SocketInitiatorThread.Read()
+20260107-06:20:34.055 : Session reset: ResetOnDisconnect
+20260107-06:23:04.614 : Created session
+20260107-06:23:04.646 : Connecting to 127.0.0.1 on port 11265
+20260107-06:23:04.659 : Connection succeeded
+20260107-06:23:04.672 : Session reset: ResetOnLogon
+20260107-06:23:04.678 : Session reset: ResetSeqNumFlag
+20260107-06:23:04.701 : Initiated logon request
+20260107-06:23:05.276 : Sequence numbers reset due to ResetSeqNumFlag=Y
+20260107-06:23:05.279 : Received logon
+20260107-06:23:18.643 : Initiated logout request
+20260107-06:23:18.844 : Received logout response
+20260107-06:23:18.845 : Session reset: ResetOnLogout
+20260107-06:23:18.845 : Session FIX.4.4:Jetfyx_Q->oneZero_UAT_Q disconnecting: Received logout response
+20260107-06:23:18.851 : Session reset: ResetOnDisconnect
+20260107-06:23:18.866 : Session FIX.4.4:Jetfyx_Q->oneZero_UAT_Q already disconnected: System.ObjectDisposedException: The CancellationTokenSource has been disposed.
+   at System.Threading.CancellationTokenSource.get_Token()
+   at QuickFix.SocketInitiatorThread.ReadSome(Byte[] buffer, Int32 timeoutMilliseconds)
+   at QuickFix.SocketInitiatorThread.Read()
+20260107-06:23:18.866 : Session reset: ResetOnDisconnect
+20260107-07:14:13.208 : Created session
+20260107-07:14:13.226 : Connecting to 127.0.0.1 on port 11265
+20260107-07:14:13.233 : Connection succeeded
+20260107-07:14:13.241 : Session reset: ResetOnLogon
+20260107-07:14:13.246 : Session reset: ResetSeqNumFlag
+20260107-07:14:13.260 : Initiated logon request
+20260107-07:14:14.022 : Sequence numbers reset due to ResetSeqNumFlag=Y
+20260107-07:14:14.024 : Received logon
+20260107-07:15:10.110 : Initiated logout request
+20260107-07:15:10.305 : Received logout response
+20260107-07:15:10.306 : Session reset: ResetOnLogout
+20260107-07:15:10.306 : Session FIX.4.4:Jetfyx_Q->oneZero_UAT_Q disconnecting: Received logout response
+20260107-07:15:10.312 : Session reset: ResetOnDisconnect
+20260107-07:15:10.322 : Session FIX.4.4:Jetfyx_Q->oneZero_UAT_Q already disconnected: System.ObjectDisposedException: The CancellationTokenSource has been disposed.
+   at QuickFix.SocketInitiatorThread.ReadSome(Byte[] buffer, Int32 timeoutMilliseconds)
+   at QuickFix.SocketInitiatorThread.Read()
+20260107-07:15:10.322 : Session reset: ResetOnDisconnect
+20260107-07:15:25.352 : Created session
+20260107-07:15:25.370 : Connecting to 127.0.0.1 on port 11265
+20260107-07:15:25.377 : Connection succeeded
+20260107-07:15:25.385 : Session reset: ResetOnLogon
+20260107-07:15:25.390 : Session reset: ResetSeqNumFlag
+20260107-07:15:25.404 : Initiated logon request
+20260107-07:15:25.974 : Sequence numbers reset due to ResetSeqNumFlag=Y
+20260107-07:15:25.975 : Received logon
+20260107-07:16:32.953 : Initiated logout request
+20260107-07:16:33.148 : Received logout response
+20260107-07:16:33.149 : Session reset: ResetOnLogout
+20260107-07:16:33.149 : Session FIX.4.4:Jetfyx_Q->oneZero_UAT_Q disconnecting: Received logout response
+20260107-07:16:33.155 : Session reset: ResetOnDisconnect
+20260107-07:16:33.164 : Session FIX.4.4:Jetfyx_Q->oneZero_UAT_Q already disconnected: System.ObjectDisposedException: The CancellationTokenSource has been disposed.
+   at QuickFix.SocketInitiatorThread.ReadSome(Byte[] buffer, Int32 timeoutMilliseconds)
+   at QuickFix.SocketInitiatorThread.Read()
+20260107-07:16:33.165 : Session reset: ResetOnDisconnect
+20260107-07:36:22.453 : Created session
+20260107-07:36:22.485 : Connecting to 127.0.0.1 on port 11265
+20260107-07:36:22.497 : Connection succeeded
+20260107-07:36:22.510 : Session reset: ResetOnLogon
+20260107-07:36:22.517 : Session reset: ResetSeqNumFlag
+20260107-07:36:22.539 : Initiated logon request
+20260107-07:36:23.291 : Sequence numbers reset due to ResetSeqNumFlag=Y
+20260107-07:36:23.294 : Received logon
